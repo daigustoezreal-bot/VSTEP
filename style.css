@@ -1,0 +1,210 @@
+/* Thiết lập cơ bản */
+body {
+    font-family: 'Montserrat', sans-serif; /* Yêu cầu 1: Font Montserrat */
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.test-container {
+    display: flex;
+    max-width: 100%;
+    height: 95vh;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* CẤU TRÚC 2 CỘT */
+.column {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px;
+}
+
+.left-column {
+    border-right: 1px solid #e0e0e0;
+    background-color: #fff;
+    flex: 1.3; 
+}
+
+.right-column {
+    background-color: #fafafa;
+    flex: 0.7;
+    display: flex;
+    flex-direction: column; /* Để đẩy nút nộp bài xuống dưới cùng nếu cần */
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #e9ecef;
+    color: #555;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.tab-btn:hover {
+    background-color: #dbe2e8;
+}
+
+.tab-btn.active {
+    background: #007bff;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,123,255,0.3);
+}
+
+/* NỘI DUNG BÀI ĐỌC */
+.passage-title {
+    color: #2c3e50;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.passage-text {
+    line-height: 1.8;
+    font-size: 1.05em;
+    text-align: justify;
+    color: #444;
+}
+
+.passage-text h4 {
+    color: #0056b3;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.passage-text p {
+    margin-bottom: 15px;
+}
+
+/* CÂU HỎI */
+#question-area {
+    flex-grow: 1; /* Chiếm hết khoảng trống để đẩy nút submit xuống */
+}
+
+.question-item {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.question-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.question-text {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* Options A, B, C, D */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option {
+    padding: 12px 15px;
+    border: 1px solid #d1d9e6;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.option:hover {
+    background-color: #f1f8ff;
+    border-color: #007bff;
+}
+
+.option.selected {
+    background-color: #e7f1ff;
+    border-color: #007bff;
+    color: #0056b3;
+    font-weight: 600;
+}
+
+/* Kết quả Review */
+.correct-answer {
+    background-color: #d4edda !important;
+    border-color: #c3e6cb !important;
+    color: #155724 !important;
+}
+
+.incorrect-answer {
+    background-color: #f8d7da !important;
+    border-color: #f5c6cb !important;
+    color: #721c24 !important;
+}
+
+/* Nút Nộp bài */
+#submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(40, 167, 69, 0.2);
+    transition: background 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#submit-btn:hover {
+    background-color: #218838;
+}
+
+/* Class để ẩn nút nộp bài (Yêu cầu 3) */
+.hidden {
+    display: none !important;
+}
+
+/* Đồng hồ */
+#timer-display {
+    font-size: 2.2em;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    letter-spacing: 2px;
+    font-family: 'Montserrat', sans-serif;
+}
